@@ -289,12 +289,9 @@ function App() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
-                   <Package className="w-5 h-5 text-black" />
-                </div>
-                <span className="text-2xl font-bold text-white">iStockPro</span>
-              </div>
+              <a href="#" className="flex items-center">
+              <img src="/images/istockpro.png" alt="iStockPro Logo" className="h-[92px] w-auto" />
+            </a>
               <p className="text-gray-400 leading-relaxed">
                  La solution SaaS qui révolutionne la gestion de stock pour les boutiques Apple.
                </p>
